@@ -1,0 +1,8 @@
+{
+  "name": "GM Toggle Button",
+  "version": "1.0.0",
+  "author": "you",
+  "description": "Gear button: tap to switch Creative <-> Survival",
+  "main": "libgm_toggle.so",
+  "abi": "arm64-v8a"
+}
